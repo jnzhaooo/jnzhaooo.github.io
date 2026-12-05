@@ -8,7 +8,7 @@ author_profile: true
 
 
 <h4>Journal Papers</h4>
-1. **J. Zhao**, B. Ye, X. Yu, R. Majumdar and X. Yin. ["Task and motion planning of dynamic systems using hyperproperties for signal temporal logics."](https://www.sciencedirect.com/science/article/pii/S1751570X26000713) ***Nonlinear Analysis: Hybrid Systems***, accepted and in press, 2026. 
+1. **J. Zhao**, B. Ye, X. Yu, R. Majumdar and X. Yin. ["Task and motion planning of dynamic systems using hyperproperties for signal temporal logics."](https://www.sciencedirect.com/science/article/pii/S1751570X26000713) ***Nonlinear Analysis: Hybrid Systems***, vol. 62, Art. no. 101745, 2026. 
 1. **J. Zhao**, K. Zhu, M. Feng, S. Li and X. Yin. ["No-regret path planning for temporal logic tasks in partially-known environments."](https://journals.sagepub.com/doi/10.1177/02783649251315758) ***The International Journal of Robotics Research***, vol. 44, no. 9, pp. 1526-1552, August 2025.
 1. **J. Zhao**, S. Li and X. Yin. ["A unified framework for verification of observational properties for partially-observed discrete-event systems."](https://ieeexplore.ieee.org/document/10404001/) ***IEEE Transactions on Automatic Control***, vol. 69, no. 7, pp. 4710-4717, July 2024. 
 1. **J. Zhao**, K. Zhu, H. Hu, X. Yu, X. Li and H. Wang. ["Formation control of networked mobile robots with unknown reference orientation."](https://ieeexplore.ieee.org/document/10024048/) ***IEEE/ASME Transactions on Mechatronics***, vol. 28, no. 4, pp. 2200–2212, Aug. 2023. 
@@ -18,7 +18,7 @@ author_profile: true
 <br />
 
 <h4>Conference Papers</h4>
-1. **J. Zhao**, C. Kang, Y. Chen, B. Cui and X. Yin. "Distributionally robust safe control of robotic manipulators in dynamic environments." ***IEEE/RSJ International Conference on Intelligent Robots and Systems***, accepted, 2026. 
+1. **J. Zhao**, C. Kang, Y. Chen, B. Cui and X. Yin. ["Distributionally robust safe control of robotic manipulators in dynamic environments."](https://ieeexplore.ieee.org/document/11776834/) ***IEEE/RSJ International Conference on Intelligent Robots and Systems***, pp. 14735-14741, 2026. 
 1. **J. Zhao**, B. Cui, D. V. Dimarogonas, R. Majumdar and X. Yin. ["Regret-optimal supervisory control of partially-known discrete-event systems."](https://ieeexplore.ieee.org/document/11312480/) ***64th IEEE Conference on Decision and Control***, pp. 1214-1219, 2025. 
 1. **J. Zhao**, M. Feng, Y. Zhang, S. Wang and X. Yin. ["Adaptive visual servoing control barrier function of robotic manipulators with uncalibrated camera."](https://ieeexplore.ieee.org/document/11246771/) ***IEEE/RSJ International Conference on Intelligent Robots and Systems***, pp. 13067-13074, 2025. 
 1. **J. Zhao**, K. Zhu, S. Li and X. Yin. ["To explore or not to explore: Regret-based LTL planning in partially-known environments."](https://www.sciencedirect.com/science/article/pii/S2405896323007838) ***22nd IFAC World Congress***, pp. 12171-12177, 2023. 
