@@ -102,6 +102,10 @@ li { margin: 0.15em 0; }
 
 .pub-list { margin-bottom: 0.4em; }
 
+h3 { font-size: 1.15em; font-weight: 600; margin: 1.2em 0 0.5em; }
+ol.pubs { margin: 0; padding-left: 1.8em; }
+ol.pubs li { margin: 0.45em 0; }
+
 .plain-list li { margin: 0.35em 0; }
 .plain-list .where { color: var(--muted); }
 
