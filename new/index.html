@@ -41,20 +41,6 @@
     </div>
   </div>
 
-  <!-- ================= News ================= -->
-  <h2>News</h2>
-  <ul class="news" id="news">
-    <li><span class="date">Apr. 2026:</span> I joined <a href="https://www.mpi-sws.org/">MPI-SWS</a> as a postdoctoral researcher.</li>
-    <li><span class="date">Mar. 2026:</span> My Ph.D. thesis was selected as an SJTU Excellent Doctoral Dissertation Finalist (top 3%).</li>
-    <li><span class="date">Jan. 2026:</span> My Ph.D. thesis received the Excellent Doctoral Dissertation award (ranked first) of the School of Automation and Intelligent Sensing, SJTU.</li>
-    <li><span class="date">Dec. 2025:</span> I received my Ph.D. from SJTU and was named an Outstanding Graduate of SJTU.</li>
-    <li><span class="date">Nov. 2025:</span> I gave an invited talk at the 9th CAA TCCT Conference on Discrete Event Dynamic Systems, Shanghai.</li>
-    <li><span class="date">Mar. 2025:</span> I gave an invited talk at the Division of Decision and Control Systems, KTH Royal Institute of Technology.</li>
-    <li class="older"><span class="date">Jan. 2025:</span> I gave an invited talk at MPI-SWS, Kaiserslautern.</li>
-    <li class="older"><span class="date">Dec. 2024:</span> I started a research visit at MPI-SWS with Prof. Rupak Majumdar.</li>
-    <li><button class="toggle" type="button" id="news-toggle" aria-expanded="false">Click here to show / hide previous ones...</button></li>
-  </ul>
-
   <!-- ================= Selected publications ================= -->
   <h2>Selected Publications <small>(full publications can be found <a href="/publications/">here</a>)</small></h2>
   <div class="pub-list">
@@ -169,15 +155,5 @@
   </footer>
 </div>
 
-<script>
-  (function () {
-    var news = document.getElementById('news');
-    var btn = document.getElementById('news-toggle');
-    btn.addEventListener('click', function () {
-      var open = news.classList.toggle('expanded');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  })();
-</script>
 </body>
 </html>

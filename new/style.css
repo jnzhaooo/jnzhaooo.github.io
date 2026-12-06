@@ -77,20 +77,6 @@ h2 small {
 ul { margin: 0; padding-left: 1.4em; }
 li { margin: 0.15em 0; }
 
-.news .date { font-style: italic; }
-.news .older { display: none; }
-.news.expanded .older { display: list-item; }
-
-.toggle {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: var(--text);
-  font: inherit;
-  cursor: pointer;
-}
-.toggle:hover { color: var(--link); }
-
 /* ---------- publications ---------- */
 .pub {
   display: grid;
