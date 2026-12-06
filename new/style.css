@@ -1,0 +1,136 @@
+/* Single-page academic homepage. Layout modelled on a GitHub-markdown style page. */
+:root {
+  --text: #1f2328;
+  --muted: #59636e;
+  --link: #0969da;
+  --border: #d1d9e0;
+  --card: #f6f8fa;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.page {
+  max-width: 1012px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+/* ---------- header: photo + bio ---------- */
+.intro {
+  display: grid;
+  grid-template-columns: 25% 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.profile { text-align: center; }
+
+.profile img {
+  width: 90%;
+  max-width: 220px;
+  border-radius: 10%;
+  margin-top: 10px;
+}
+
+.profile .links { margin-top: 6px; line-height: 1.5; }
+.profile .links .sep { color: var(--muted); margin: 0 4px; }
+
+h1 {
+  font-size: 2em;
+  font-weight: 600;
+  margin: 0.4em 0 0.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+.bio p { margin: 0 0 0.5em; }
+
+/* ---------- sections ---------- */
+h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin: 1.6em 0 0.8em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h2 small {
+  font-size: 0.6em;
+  font-weight: 400;
+  color: var(--text);
+}
+
+ul { margin: 0; padding-left: 1.4em; }
+li { margin: 0.15em 0; }
+
+.news .date { font-style: italic; }
+.news .older { display: none; }
+.news.expanded .older { display: list-item; }
+
+.toggle {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.toggle:hover { color: var(--link); }
+
+/* ---------- publications ---------- */
+.pub {
+  display: grid;
+  grid-template-columns: 25% 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 10px;
+}
+
+.pub:nth-child(odd) { background: var(--card); }
+
+.pub .thumb img {
+  width: 100%;
+  max-height: 170px;
+  object-fit: contain;
+  background: #fff;
+  display: block;
+}
+
+.pub .title { font-weight: 600; }
+.pub .venue { color: var(--text); }
+.pub .me { font-weight: 700; }
+
+.pub-list { margin-bottom: 0.4em; }
+
+.plain-list li { margin: 0.35em 0; }
+.plain-list .where { color: var(--muted); }
+
+footer {
+  margin-top: 3em;
+  padding-top: 1em;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85em;
+  text-align: center;
+}
+
+/* ---------- small screens ---------- */
+@media (max-width: 700px) {
+  .intro, .pub { grid-template-columns: 1fr; }
+  .profile img { width: 50%; }
+  .pub .thumb img { max-height: 220px; }
+}
