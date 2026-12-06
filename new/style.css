@@ -90,7 +90,8 @@ li { margin: 0.15em 0; }
 
 .pub:nth-child(odd) { background: var(--card); }
 
-.pub .thumb img {
+.pub .thumb img,
+.pub .thumb video {
   width: 100%;
   max-height: 125px;
   object-fit: contain;
@@ -125,5 +126,5 @@ footer {
 @media (max-width: 700px) {
   .intro, .pub { grid-template-columns: 1fr; }
   .profile img { width: 50%; }
-  .pub .thumb img { max-height: 220px; }
+  .pub .thumb img, .pub .thumb video { max-height: 220px; }
 }
